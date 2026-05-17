@@ -1,0 +1,59 @@
+# ============================================================
+# Unity用 .gitignore
+# ============================================================
+
+# Unityが自動生成するフォルダ（PC固有のため除外）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# VisualStudio / Rider などのIDEファイル
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS固有ファイル
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Unityのクラッシュレポート
+sysinfo.txt
+crashlytics-build.properties
+
+# パッケージのキャッシュ（大容量のため除外）
+[Pp]ackages/[Pp]ackage[Ll]ock.json
+
+# Android / iOS ビルド成果物
+*.apk
+*.aab
+*.ipa
+
+# ============================================================
+# 重要：以下のフォルダはGit管理対象（除外しない）
+# Assets/
+# ProjectSettings/
+# Packages/manifest.json
+# ============================================================
